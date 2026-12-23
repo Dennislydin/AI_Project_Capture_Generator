@@ -19,3 +19,15 @@ TONER = {
     "mystisk": "Mystisk och gåtfull. Väck nyfikenhet utan att avslöja allt.",
     "barnvänlig": "Enkel, glad och snäll. Ska passa och förstås av ett barn.",
 }
+
+
+# Här samlar vi alla teman som användaren kan välja mellan (valfritt).
+# Temat säger vad bildtexten ska handla om eller vilket sammanhang den passar i.
+# Samma format som TONER: nyckeln är namnet, värdet är instruktionen till AI:n.
+
+TEMAN = {
+    "sport": "Koppla bildtexten till sport, träning eller tävling. Använd gärna sporttermer.",
+    "skola": "Koppla bildtexten till skolan, till exempel lektioner, prov, läxor eller raster.",
+    "jobb": "Koppla bildtexten till jobbet, till exempel kollegor, möten, deadlines eller fikapauser.",
+    "seriöst": "Håll bildtexten seriös och eftertänksam. Inga skämt, fokusera på det som är viktigt i bilden.",
+}
